@@ -1,0 +1,3462 @@
+[
+    {
+        "env": "Windows",
+        "result": [
+            {
+                "build": "1914",
+                "time": 1673324553,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 17,
+                                "skip": 0,
+                                "fail": 34,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/QA_Velocity_MCSTest82/552/Tests-Edge/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "200",
+                "time": 1675775855,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 8,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/QA_Velocity_MCSTest82/577/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "2007",
+                "time": 1675776489,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 0,
+                                "skip": 0,
+                                "fail": 51,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/QA_Velocity_MCSTest82/577/Tests-Edge/"
+                            },
+                            {
+                                "pass": 0,
+                                "skip": 0,
+                                "fail": 51,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/QA_Velocity_MCSTest82/577/Tests-Edge/"
+                            },
+                            {
+                                "pass": 8,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/QA_Velocity_MCSTest82/577/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "2015",
+                "time": 1676456803,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 0,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/QA_Velocity_MCSTest82/584/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "251",
+                "time": 1717583480,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 103,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_Feed_Dev_AGOL_GUI/508/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 103,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_Feed_Dev_AGOL_GUI/509/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 103,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/953/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 105,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/954/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 95,
+                                "skip": 0,
+                                "fail": 14,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/956/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 10,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/957/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 12,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/958/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "252",
+                "time": 1718414271,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/959/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/960/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/961/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/962/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/964/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/965/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "253",
+                "time": 1719277713,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/966/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/967/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/968/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/969/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 53,
+                                "skip": 0,
+                                "fail": 32,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/973/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 49,
+                                "skip": 0,
+                                "fail": 36,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/973/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/974/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "21",
+                "time": 1719823930,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 64,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "https://psqadashboard.esri.com/velocityReports/30-06-2024/Chrome_193.html"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 50,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1281/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 50,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1282/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "254",
+                "time": 1720144370,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/975/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/976/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/977/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 9,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/978/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/979/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/980/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/981/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "255",
+                "time": 1721097290,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 9,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/982/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 11,
+                                "skip": 0,
+                                "fail": 74,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/983/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 11,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/984/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/985/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 8,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/986/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/987/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/988/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "256",
+                "time": 1721961974,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/989/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 9,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/990/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 36,
+                                "skip": 0,
+                                "fail": 49,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/991/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/992/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/993/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/994/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/995/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "257",
+                "time": 1722916963,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/996/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/997/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/998/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/999/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 11,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1000/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1001/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "258",
+                "time": 1723596342,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1002/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1003/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1004/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1005/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1006/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "259",
+                "time": 1724203119,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1007/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1008/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1009/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1010/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1011/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1012/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1013/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1014/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1015/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1016/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1017/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 69,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1018/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "260",
+                "time": 1725589319,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 11,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1019/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1020/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "261",
+                "time": 1725932191,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1021/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1024/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1025/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1026/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1027/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "262",
+                "time": 1726709369,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1028/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1029/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1030/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1031/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1032/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1033/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 67,
+                                "skip": 0,
+                                "fail": 25,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1034/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1035/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "263",
+                "time": 1727746458,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1036/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1037/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1038/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1039/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1040/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1041/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "264",
+                "time": 1728437231,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1042/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1043/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1044/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1045/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1046/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1047/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1048/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1049/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "265",
+                "time": 1729302437,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1050/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 11,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1051/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 1,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1052/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1053/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 0,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1054/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 2,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1055/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "266",
+                "time": 1730166297,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1056/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1058/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1059/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1060/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "267",
+                "time": 1730775002,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1061/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1062/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1063/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1064/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1065/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 6,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1066/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 11,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1067/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1068/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "268",
+                "time": 1731640136,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1069/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1070/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 12,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1071/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1072/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 8,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1073/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 9,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1074/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1075/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "269",
+                "time": 1732592071,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 5,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1076/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1077/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1078/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1079/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 97,
+                                "skip": 0,
+                                "fail": 4,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1080/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 13,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1081/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 9,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1082/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "270",
+                "time": 1733374762,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 98,
+                                "skip": 0,
+                                "fail": 3,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1083/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 69,
+                                "skip": 0,
+                                "fail": 32,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1084/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 21,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1085/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 18,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1086/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 69,
+                                "skip": 0,
+                                "fail": 33,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1087/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 25,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1088/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 19,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1089/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1090/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "271",
+                "time": 1734483029,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1092/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1093/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 19,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1094/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1095/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 17,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1096/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "272",
+                "time": 1735088637,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 23,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1097/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1098/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 82,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1099/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1100/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1101/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 83,
+                                "skip": 0,
+                                "fail": 21,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1102/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1103/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "273",
+                "time": 1735869067,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1104/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1105/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1106/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1107/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 15,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1108/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 70,
+                                "skip": 0,
+                                "fail": 36,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1109/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1110/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "274",
+                "time": 1736822027,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 72,
+                                "skip": 0,
+                                "fail": 34,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1111/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 72,
+                                "skip": 0,
+                                "fail": 34,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1112/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 63,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1113/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 75,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1114/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 34,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1115/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 75,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1116/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 75,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1117/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "275",
+                "time": 1737592866,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 14,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1118/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1119/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1120/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 13,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1121/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 34,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1122/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 79,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1123/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 32,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1124/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "276",
+                "time": 1738636490,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 21,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1126/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 26,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1127/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 21,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1128/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 25,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1129/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 24,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1130/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "277",
+                "time": 1739242393,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 94,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1131/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 27,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1132/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1133/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1134/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 32,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1135/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 28,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1136/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 29,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1137/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 37,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1139/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "278",
+                "time": 1740191475,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 27,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1140/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 38,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1141/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 40,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1142/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 25,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1143/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 29,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1144/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 28,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1145/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "279",
+                "time": 1741057659,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 26,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1146/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 25,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1147/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1148/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 29,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1149/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 40,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1151/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 40,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1152/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "280",
+                "time": 1741836642,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1153/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 37,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1154/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 29,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1155/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1156/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 33,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1157/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 94,
+                                "skip": 0,
+                                "fail": 24,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1160/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 72,
+                                "skip": 0,
+                                "fail": 46,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1161/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 63,
+                                "skip": 0,
+                                "fail": 56,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1162/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 63,
+                                "skip": 0,
+                                "fail": 56,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1163/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 33,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1164/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 27,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1165/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 26,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1166/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 28,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1167/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "291",
+                "time": 1743658711,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1168/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1169/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "292",
+                "time": 1743833302,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1170/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1171/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 89,
+                                "skip": 0,
+                                "fail": 30,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1172/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 26,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1173/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 28,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1174/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 70,
+                                "skip": 0,
+                                "fail": 49,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1175/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "293",
+                "time": 1744686001,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 70,
+                                "skip": 0,
+                                "fail": 49,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1176/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 68,
+                                "skip": 0,
+                                "fail": 51,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1177/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 73,
+                                "skip": 0,
+                                "fail": 47,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1178/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 72,
+                                "skip": 0,
+                                "fail": 48,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1179/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 73,
+                                "skip": 0,
+                                "fail": 47,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1180/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 40,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1181/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "294",
+                "time": 1745377535,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 41,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1182/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 40,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1183/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 62,
+                                "skip": 0,
+                                "fail": 59,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1184/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1185/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 38,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1186/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 38,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1187/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "295",
+                "time": 1746068372,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 36,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1188/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 36,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1189/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 37,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1190/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1191/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 47,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1192/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 52,
+                                "skip": 0,
+                                "fail": 72,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1193/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 51,
+                                "skip": 0,
+                                "fail": 73,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1194/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "296",
+                "time": 1746863330,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 44,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1195/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 33,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1196/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 33,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1197/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 48,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1198/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 63,
+                                "skip": 0,
+                                "fail": 63,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1199/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "67",
+                "time": 1747470728,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 73,
+                                "skip": 0,
+                                "fail": 52,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1200/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "68",
+                "time": 1747724699,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 72,
+                                "skip": 0,
+                                "fail": 53,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1201/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 73,
+                                "skip": 0,
+                                "fail": 52,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1202/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "69",
+                "time": 1747899105,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 68,
+                                "skip": 0,
+                                "fail": 57,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1203/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 50,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1204/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "70",
+                "time": 1748072001,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 45,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1205/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 78,
+                                "skip": 0,
+                                "fail": 48,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1206/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 80,
+                                "skip": 0,
+                                "fail": 46,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1207/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "71",
+                "time": 1748498067,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 45,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1208/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1209/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 41,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1210/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 93,
+                                "skip": 0,
+                                "fail": 36,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1211/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "72",
+                "time": 1748999992,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 34,
+                                "skip": 0,
+                                "fail": 95,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1212/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "73",
+                "time": 1749069988,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 6,
+                                "skip": 0,
+                                "fail": 123,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1213/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "",
+                "time": 1749192722,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 105,
+                                "skip": 0,
+                                "fail": 24,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1214/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 94,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1215/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "1",
+                "time": 1749520823,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 42,
+                                "skip": 0,
+                                "fail": 87,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1216/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 106,
+                                "skip": 0,
+                                "fail": 23,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1217/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 106,
+                                "skip": 0,
+                                "fail": 23,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1218/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "2",
+                "time": 1749792990,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 95,
+                                "skip": 0,
+                                "fail": 34,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1219/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "3",
+                "time": 1749883143,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 106,
+                                "skip": 0,
+                                "fail": 23,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1220/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 110,
+                                "skip": 0,
+                                "fail": 19,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1221/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "4",
+                "time": 1750224246,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 110,
+                                "skip": 0,
+                                "fail": 19,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1222/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 113,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1223/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 119,
+                                "skip": 0,
+                                "fail": 10,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1224/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 117,
+                                "skip": 0,
+                                "fail": 12,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1225/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "5",
+                "time": 1750744741,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 113,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1226/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 76,
+                                "skip": 0,
+                                "fail": 53,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1227/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 107,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1228/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 112,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1229/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "6",
+                "time": 1751106328,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 108,
+                                "skip": 0,
+                                "fail": 24,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1230/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 111,
+                                "skip": 0,
+                                "fail": 21,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1231/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "7",
+                "time": 1751449547,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 117,
+                                "skip": 0,
+                                "fail": 16,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1232/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 119,
+                                "skip": 0,
+                                "fail": 14,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1233/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 120,
+                                "skip": 0,
+                                "fail": 13,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1234/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "8",
+                "time": 1751709730,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 120,
+                                "skip": 0,
+                                "fail": 13,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1235/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 119,
+                                "skip": 0,
+                                "fail": 14,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1236/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 113,
+                                "skip": 0,
+                                "fail": 20,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1237/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 111,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1238/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "9",
+                "time": 1752229317,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 110,
+                                "skip": 0,
+                                "fail": 23,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1239/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1240/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 52,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1241/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "10",
+                "time": 1752659608,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 56,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1242/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 75,
+                                "skip": 0,
+                                "fail": 58,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1243/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 59,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1244/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 59,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1245/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "11",
+                "time": 1753183680,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 74,
+                                "skip": 0,
+                                "fail": 59,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1246/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 77,
+                                "skip": 0,
+                                "fail": 56,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1247/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 85,
+                                "skip": 0,
+                                "fail": 48,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1248/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 35,
+                                "skip": 0,
+                                "fail": 98,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1249/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 22,
+                                "skip": 0,
+                                "fail": 111,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1250/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 28,
+                                "skip": 0,
+                                "fail": 105,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1251/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "12",
+                "time": 1753939583,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 36,
+                                "skip": 0,
+                                "fail": 97,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1253/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 35,
+                                "skip": 0,
+                                "fail": 98,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1254/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "13",
+                "time": 1754374839,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 36,
+                                "skip": 0,
+                                "fail": 97,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1256/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 36,
+                                "skip": 0,
+                                "fail": 97,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1257/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 29,
+                                "skip": 0,
+                                "fail": 105,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1258/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "14",
+                "time": 1754625389,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 28,
+                                "skip": 0,
+                                "fail": 106,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/1259/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 25,
+                                "skip": 0,
+                                "fail": 109,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "15",
+                "time": 1755053928,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 27,
+                                "skip": 0,
+                                "fail": 107,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 25,
+                                "skip": 0,
+                                "fail": 109,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 25,
+                                "skip": 0,
+                                "fail": 109,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 26,
+                                "skip": 0,
+                                "fail": 108,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 30,
+                                "skip": 0,
+                                "fail": 104,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 40,
+                                "skip": 0,
+                                "fail": 94,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "16",
+                "time": 1755764615,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 36,
+                                "skip": 0,
+                                "fail": 98,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 30,
+                                "skip": 0,
+                                "fail": 104,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 33,
+                                "skip": 0,
+                                "fail": 101,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "17",
+                "time": 1756146517,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 1,
+                                "skip": 0,
+                                "fail": 133,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 73,
+                                "skip": 0,
+                                "fail": 61,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 52,
+                                "skip": 0,
+                                "fail": 82,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Regression_BAT_Dev_AGOL_GUI/0/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "18",
+                "time": 1756454827,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 48,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1274/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 84,
+                                "skip": 0,
+                                "fail": 50,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1275/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "19",
+                "time": 1756799581,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 46,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1276/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 91,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1277/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "20",
+                "time": 1756972741,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 47,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1278/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 58,
+                                "skip": 0,
+                                "fail": 76,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1279/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 81,
+                                "skip": 0,
+                                "fail": 53,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1280/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "22",
+                "time": 1757599470,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 92,
+                                "skip": 0,
+                                "fail": 44,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1285/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 48,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1285/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "23",
+                "time": 1757752261,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 94,
+                                "skip": 0,
+                                "fail": 43,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1286/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 47,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1287/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 90,
+                                "skip": 0,
+                                "fail": 47,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1288/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "24",
+                "time": 1758163289,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 66,
+                                "skip": 0,
+                                "fail": 71,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1289/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "25",
+                "time": 1758260247,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 64,
+                                "skip": 0,
+                                "fail": 73,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1290/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 68,
+                                "skip": 0,
+                                "fail": 69,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1291/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "26",
+                "time": 1758615292,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 113,
+                                "skip": 0,
+                                "fail": 24,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1292/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 115,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1295/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "27",
+                "time": 1758773483,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 97,
+                                "skip": 0,
+                                "fail": 40,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1295/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "28",
+                "time": 1758852759,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 106,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1296/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "29",
+                "time": 1759292124,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 102,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1300/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "30",
+                "time": 1759361263,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 95,
+                                "skip": 0,
+                                "fail": 42,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1301/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 102,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1302/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "31",
+                "time": 1759548197,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 102,
+                                "skip": 0,
+                                "fail": 35,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1303/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 115,
+                                "skip": 0,
+                                "fail": 22,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1304/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "32",
+                "time": 1759887367,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 126,
+                                "skip": 0,
+                                "fail": 11,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1305/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 49,
+                                "skip": 0,
+                                "fail": 88,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1306/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 119,
+                                "skip": 0,
+                                "fail": 18,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1308/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "33",
+                "time": 1760134972,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 123,
+                                "skip": 0,
+                                "fail": 14,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1309/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 128,
+                                "skip": 0,
+                                "fail": 9,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1310/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 130,
+                                "skip": 0,
+                                "fail": 7,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1311/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 118,
+                                "skip": 0,
+                                "fail": 19,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1312/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "34",
+                "time": 1760654644,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 109,
+                                "skip": 0,
+                                "fail": 28,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1313/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 87,
+                                "skip": 0,
+                                "fail": 50,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1314/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "35",
+                "time": 1761004149,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 88,
+                                "skip": 0,
+                                "fail": 49,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1315/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 63,
+                                "skip": 0,
+                                "fail": 74,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1316/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 95,
+                                "skip": 0,
+                                "fail": 42,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1317/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 104,
+                                "skip": 0,
+                                "fail": 33,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1318/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "36",
+                "time": 1761341903,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 106,
+                                "skip": 0,
+                                "fail": 31,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1319/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 112,
+                                "skip": 0,
+                                "fail": 25,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1320/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 119,
+                                "skip": 0,
+                                "fail": 19,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1321/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "build": "37",
+                "time": 1761789932,
+                "project": [
+                    {
+                        "name": "Velocity",
+                        "suite": [
+                            {
+                                "pass": 126,
+                                "skip": 0,
+                                "fail": 14,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1322/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 125,
+                                "skip": 0,
+                                "fail": 17,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1323/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 106,
+                                "skip": 0,
+                                "fail": 36,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1324/Tests-Chrome/"
+                            },
+                            {
+                                "pass": 86,
+                                "skip": 0,
+                                "fail": 56,
+                                "name": "Web",
+                                "url": "http://mcstest87.esri.com:8080/view/QA_Velocity/job/Velocity_Selenium_AWS_DEV_BAT/1325/Tests-Chrome/"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

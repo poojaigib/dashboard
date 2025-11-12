@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Enterprise Testing Dashboard</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-grey.css">	
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.3.0/css/font-awesome.min.css">
+	<script src="https://unpkg.com/konva@4.0.5/konva.min.js"></script>
+	<script src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+	<link href="css/styles.css" rel="stylesheet" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<script src="https://cdn.jsdelivr.net/npm/apexcharts@4.1.0"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Read TestRail File -->
+	<!--<script type="text/javascript" src="SampleBuildFiles/EnterpriseTestRail.json"></script> -->
+	<script type="text/javascript" src="SampleBuildFiles/EnterpriseBuilds.js"></script>
+	<script type="text/javascript" src="SampleBuildFiles/EnterpriseTimeSeries.js"></script>
+	<script type="text/javascript" src="SampleBuildFiles/TimeUpdated.json"></script>
+	<script type="text/javascript" src="SampleBuildFiles/EnterpriseTestResults.js"></script>
+	<script src="scripts/globalVars.js"></script>	<!-- Global Variables stored here -->
+	<script src="scripts/footerScript.js"></script>	<!-- Time updated function stored here -->
+	<script src="scripts/re-size.js"></script>	<!-- Script to resize HTML elements -->
+	<script src="scripts/modalBox.js" defer></script>	<!-- Script to create the POC model box -->
+	<script type="module" src="scripts/navBarScript.js"></script>	<!-- Envt dropdown and Build Dropdown functions stored here -->
+	<script type="module" src="scripts/tooltips.js"></script>		<!-- Tooltips for radial graph stored here -->
+	<script type="module" src="scripts/utils.js"></script>		<!-- Utility functions -->
+	
+</head>
+
+<body>
+	<header>
+		<h1>Enterprise Testing Dashboard</h1>
+	</header>
+
+	<div class="w3-row w3-xlarge nav-bar">
+		<div class="w3-col left-item d-flex" >
+			<div class="w3-col w3-text-black w3-center w3-padding-10">OS :</div>
+			<div class="w3-col w3-text-black w3-dropdown-hover">
+				<button id="env_selector" class="w3-button w3-text-black"><i class="fa fa-caret-down"></i> OS</button>
+				<div id="env-dropdown-list" class="w3-dropdown-content w3-text-black w3-large w3-bar-block w3-border"></div>
+			</div>
+		</div>
+		<div class="w3-col middle-item d-flex">
+			<div class="w3-col w3-text-black w3-center w3-padding-10" >Release :</div>
+			<div class="w3-col w3-dropdown-hover w3-text-black " id="buildDataID">
+				<button id="build_selector" class="w3-button w3-text-black "><i class="fa fa-caret-down"></i> Build</button>
+				<div id="dropdown-list" class="w3-dropdown-content w3-bar-block w3-border"></div>
+			</div>
+		</div>
+		<div class="w3-col right-item d-flex">
+			<div class="w3-col w3-text-right img-container">
+    			<!-- <a href="https://agsdashboard.esri.com/endeavour/dashboard.html#" class="w3-button w3-text-black navigation-buttons"><span class="w3-text-black">Endeavour Dashboard</span></a> -->
+				<button id="infoBtn" class="w3-button w3-text-black navigation-buttons" title="Point of contact"><img class="icon" src="icons/info.png" alt="Info"></button>
+				<a href="https://agsdashboard.esri.com/endeavour/dashboard.html#" class="w3-button w3-text-black navigation-buttons" title="Endeavour Dashboard"><img class="icon" src="icons/K8s.png" alt="K8s"></a>
+				<a href="https://agsdashboard.esri.com/" class="w3-button w3-text-black navigation-buttons" title="Home"><i class="fa fa-home"></i></a>
+			</div>
+		</div>
+	</div>
+	<div class="w3-row center justify-content-center" style="border-bottom: 1px solid #ccc; display: flex;">
+		<div class="w3-col w3-text-black w3-left w3-padding-10" style="font-size: small; white-space: nowrap; margin-left: 7vw;">
+			<i class="fa fa-info-circle" style="color: #008efb;"></i>
+			<span>Test run once every 24 hours</span>
+		</div>
+	</div>
+	<!-- Modal structure -->
+	<div id="infoModal" class="modal">
+		<div class="modal-content">
+			<div id="modal-header">
+				<span class="modal-heading">Questions?</span>
+				<span class="close">&times;</span>
+			</div>
+			<p>For assistance, reach out to the functional area's point of contact.</p>
+			<table id="dataTable">
+			<thead>
+				<tr>
+					<th>Functional area</th>
+					<th title="When test runs begin">Daily test schedule (PST)</th>
+					<th>Contacts</th>
+					<th>Duration</th>
+				</tr>
+			</thead>
+			<tbody>
+				<!-- Table rows will be dynamically populated -->
+			</tbody>
+			</table>
+		</div>
+	</div>
+	<div id="Development" class="w3-container city w3-animate-opacity">
+		<div class="w3-row-padding w3-center">
+			<div id="Dev-LeftSide" class="w3-half">
+				<div><h3 id="Dev-LeftSideTitle" class="headings" >Overall Status for Build</h3></div>
+				<div id="Dev-LeftSideContainer" class="w3-card w3-container" >
+					<div id="dev-container"></div>
+				</div>
+			</div>
+
+			<div id="Dev-RightSide" class="w3-half ">
+				<h3 id="Dev-RightSideTitle" class="headings">Project: Project</h3>
+				<div class="w3-card w3-container" >
+					<div id="blank space1"></br></div>
+					<div class="w3-card-2 w3-container"><div id="app-line-dev"></div></div>
+					<div id="blank space2"></br></div>
+					<div class="w3-card-2 w3-container"><div id="app-bar-dev"></div></div>
+					<div id="blank space3"></br></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<footer class="w3-container w3-theme-dark footer-bar">
+		<div class="w3-col left-item d-flex w3-center ">
+			Powered by &nbsp;<a href="mailto:enterprise-test-automation-team@esri.com" target="_blank">Test Automation Team</a>
+		</div>
+		<div class="w3-col right-item d-flex">
+			<div class="w3-large w3-padding-10 w3-right">  
+				<span id="time_updated">Last Updated: </span> 
+			</div>
+		</div>
+	</footer>
+</body>
+
+
+
+
+<script type="module">
+
+	import { ResetHighlight, SetHighlight, updateRightSideHeadingDev, updateLeftSideHeadingDev } from './Utilities/utils.js';
+	import { drawDevBarGraph, drawDevLineGraph, updateDevBarGraph, updateDevLineGraph } from './Utilities/graphs.js';
+	import { createTooltip_dev, createTooltip_dev_sectors } from './scripts/tooltips.js';
+	import { convertFunctionalAreaName } from './scripts/utils.js';
+	import {UpdateEnvironmentDropDownOptions,UpdateBuildDropDownOptions} from './scripts/navBarScript.js';
+
+	
+	//<!-- Run First Time when the page is loaded -->
+	document.addEventListener("DOMContentLoaded",Startup);
+
+	//<!-- Run First Time when the page is loaded -->
+	function Startup() {
+		UpdateTime();
+    	PrepareData();
+		UpdateEnvironmentDropDownOptions();
+		UpdateBuildDropDownOptions();
+		window.CreateRadialGraphDev();
+  }
+
+	//<!-- Setup Data -->
+	function PrepareData() {
+		// Set the Build Number to the latest build number, which is on index 0 
+		build_selector = 0;
+		//build_selector_dev = 0
+
+		width_dev = $("#Dev-LeftSide").width() -30;
+		console.log("Width_dev:" + width_dev);
+		height_dev = window.innerHeight - 280* screenScale/9;//$("#dev-container").parent().width()*0.8;
+		//We use the #dev-container for QA page also as the width and height are coming as 
+		//negative. No idea why!! 
+		width_qa = width_dev;
+		height_qa = height_dev;
+
+		//Create timeline data per build
+		//Format timeline_dev['project']['pass'][['date,pass']['date','pass']...]
+		//Format timeline_dev['project']['fail'][['date,fail']['date','fail']...]
+		//Format timeline_dev['project']['skip'][['date,skip']['date','skip']...]
+		
+		input_JSON_Dev = data;
+		var times = timeseries[data[env_selector]['env']][data[env_selector]['result'][build_selector]['project'][rotation_selector]['name']]
+		var block = data[env_selector]['result'][build_selector]['project'][rotation_selector]
+		block = data[env_selector]['result'][build_selector]['project'][rotation_selector]
+	}
+
+
+	//<!-- Dev Dashboard begins here -->
+	window.CreateRadialGraphDev = function CreateRadialGraphDev() {
+		var stage_dev = new Konva.Stage({
+			container: 'dev-container',
+			width: width_dev,
+			height: height_dev
+		});
+
+		layer_dev = new Konva.Layer();
+
+		var num_dev = data[env_selector]['result'][build_selector]['project'].length;
+
+		var pies_dev =360/(num_dev);
+		
+		//**Very Important for dynamic sizing**
+		var scaling_factor = Math.min(stage_dev.width(), stage_dev.height()) / 120;
+		// console.log("scaling_factor = "+scaling_factor)
+		//var scaling_factor = stage_dev.width()/120
+
+		var smaller_dimension_dev = (width_dev < height_dev)? width_dev: height_dev;
+		var inner_radius_limit_dev = smaller_dimension_dev * 0.04;
+		var outer_radius_limit_dev = smaller_dimension_dev * 0.4;
+
+		//These two arrays are used to store the x and y coordinates of the labels
+		//on the Radial chart
+		var text_x = [];
+		var text_y = [];
+
+		console.log("Radius:" + outer_radius_limit_dev);
+		console.log("Initial NumDev:" + num_dev)
+		console.log("Initial PiesDev:" + pies_dev)
+		console.log("Middle: (" + (width_dev/2) + "," + (height_dev/2) +")");
+		console.log("Scaling Factor:" + scaling_factor);
+		
+		var yIndexOfLabels = new Set();
+		var labelHeight=0
+		var listOfKonvaComponents=[]
+
+		const sector_data = {
+			"Windows": {
+				splits: [[0,1,2,3,4,5,6],[7],[8,9,10,11],[10],[10],[11,12,13],[14,15,16,17,18]],
+				sectors: ["Portal","","Server","","","Notebook","UI Tests"],
+				color:["#e6d9ff", "#d3efff", "#e6d9ff", "#d3efff", "#e6d9ff", "#d3efff", "#ffefd3"],
+				colorText:["#A270FF", "#47BCFF", "#A270FF", "#47BCFF", "#A270FF", "#47BCFF", "#FFCB70"]
+			},
+			"Linux": {
+				splits: [[0,1,2,3,4,5,6],[7],[8,9,10,11],[10],[10],[11,12,13],[14,15,16,17,18]],
+				sectors: ["Portal","","Server","","","Notebook","UI Tests"],
+				color:["#e6d9ff", "#d3efff", "#e6d9ff", "#d3efff", "#e6d9ff", "#d3efff", "#ffefd3"],
+				colorText:["#A270FF", "#47BCFF", "#A270FF", "#47BCFF", "#A270FF", "#47BCFF", "#FFCB70"]
+			}
+		}
+		var curDivCount=360 -angleGapBetweenSlices/4
+		
+		for(let i = 0; i < sector_data[data[env_selector]["env"]].splits.length; i++ ) {
+			var env_dev = new Konva.Arc({
+				x: stage_dev.width() / 2 ,
+				y: stage_dev.height() / 2,
+				innerRadius: inner_radius_limit_dev -scaling_factor,
+				outerRadius: outer_radius_limit_dev + 2 * scaling_factor,
+				angle: pies_dev * sector_data[data[env_selector]["env"]].splits[i].length - angleGapBetweenSlices/2, // to reduce gap btw sectors reduce this
+				stroke: 'grey',
+				// fill: sector_data[data[env_selector]["env"]].color[i],
+				// opacity: 0.75,
+				strokeWidth: 1,
+				rotation: curDivCount,
+				id: i + 'mainWedge' + counter_dev
+			});
+			var env_dev_outer = new Konva.Arc({
+				x: stage_dev.width() / 2 ,
+				y: stage_dev.height() / 2,
+				innerRadius: outer_radius_limit_dev + 2 * scaling_factor,
+				outerRadius: outer_radius_limit_dev + 4 * scaling_factor,
+				angle: pies_dev * sector_data[data[env_selector]["env"]].splits[i].length - angleGapBetweenSlices/2, // to reduce gap btw sectors reduce this
+				stroke: 'grey',
+				fill: sector_data[data[env_selector]["env"]].color[i],
+				opacity: 0.7,
+				strokeWidth: 0,
+				rotation: curDivCount,
+				id: i + 'mainWedgeOuter' + counter_dev
+			});
+
+			curDivCount = curDivCount + pies_dev * sector_data[data[env_selector]["env"]].splits[i].length 
+			counter_dev = counter_dev + 1;
+			// createTooltip_dev_sectors(env_dev, sector_data[data[env_selector]["env"]].sectors[i], stage_dev );
+			
+			// add the shape to the layer
+			layer_dev.add(env_dev);
+			layer_dev.add(env_dev_outer);
+		}
+
+		/* We put the labels around the radial chart in a circle with radius slightly larger than the outer radius
+		of radial chart 
+		*/ 
+		
+		for(let ab = 0; ab < (num_dev) ; ab++) {
+			let angle_dev = (ab - 0.5)*(pies_dev);
+			let test_angle_dev = 360-((ab*pies_dev+(ab+1)*pies_dev)/2)+angleGapBetweenSlices/2;
+		
+			let new_x_1 = stage_dev.width()/2+ outer_radius_limit_dev * Math.cos(test_angle_dev * Math.PI/180);
+			let new_y_1 = stage_dev.height()/2 - outer_radius_limit_dev * Math.sin(test_angle_dev * Math.PI/180);
+				
+			let new_x_2 = stage_dev.width()/2  + (outer_radius_limit_dev + 30 * scaling_factor/10)* Math.cos(test_angle_dev * Math.PI/180);
+			let new_y_2 = stage_dev.height()/2 - (outer_radius_limit_dev + 30 * scaling_factor/10) * Math.sin(test_angle_dev * Math.PI/180);
+			
+			let new_x_bend = new_x_2;
+			let new_x_text = new_x_2;
+			
+			if(new_x_2 < stage_dev.width()/2 ) {
+				new_x_bend = new_x_2 - 30;
+				new_x_text = new_x_2;
+			}
+			else {
+				new_x_bend = new_x_2 + 30;
+				new_x_text = new_x_2;
+			}
+			
+			text_x[ab] = new_x_text;
+			text_y[ab] = new_y_2;
+			
+			console.log("Line: (" + new_x_1 + "," + new_y_1 + ") (" + new_x_2 + "," + new_y_2 + ") (" + new_x_bend + "," + new_y_2 + ")");
+						
+			var labelLine = new Konva.Line({points: [new_x_1, new_y_1, new_x_2, new_y_2, new_x_bend, new_y_2],
+											stroke: "black",
+											strokeWidth: 3 *scaling_factor/5,
+											lineCap: 'round',
+											lineJoin: 'round'
+									});
+			listOfKonvaComponents.push(labelLine)
+			// layer_dev.add(labelLine);
+		}
+		
+		var textTest_running_dev_color='#85B1EA';
+		var textBuild_running_dev_color='#FDE2D8';
+		var textBuild_failed_dev_color='#E1B7C3';
+		var textBuild_incomplete_dev_color='#d966ff';
+
+		//Radial Chart Legend
+		
+		var section_parts_dev = stage_dev.width()/20;
+
+		var textLegend = new Konva.Text({
+					y: stage_dev.height() - 15.5*scaling_factor,
+						x:  2.5*scaling_factor,
+						text: 'Test Results',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+					
+		var rectPass100_dev = new Konva.Rect({
+						y: stage_dev.height() - 10 * scaling_factor - 2.5*scaling_factor,
+						x: 2.5*scaling_factor,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: '#01A36C'
+					});
+					
+		var textPass100_dev = new Konva.Text({
+						y: stage_dev.height() - 10 * scaling_factor - 2.5*scaling_factor,
+						x:  5*scaling_factor,
+						text: ' 100%',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectPass_dev = new Konva.Rect({
+						y: stage_dev.height() - 7 * scaling_factor - 2.5*scaling_factor,
+						x: 2.5*scaling_factor,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: '#00e396'
+					});
+
+		var textPass_dev = new Konva.Text({
+						y: stage_dev.height() - 7 * scaling_factor - 2.5*scaling_factor,
+						x:  5*scaling_factor,
+						text: ' 95% - 99%',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectSkip_dev = new Konva.Rect({
+						y: stage_dev.height() - 6.5 * scaling_factor,
+						x:  2.5*scaling_factor,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: '#feb019'
+					});
+
+		var textSkip_dev = new Konva.Text({
+						y: stage_dev.height() - 6.5 * scaling_factor,
+						x:  5*scaling_factor,
+						text: ' 85% - 95%',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectFail_dev = new Konva.Rect({
+						y: stage_dev.height() - 6 * scaling_factor + 2.5*scaling_factor,
+						x:  2.5*scaling_factor,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: '#ff4561',
+					});
+
+		var textFail_dev = new Konva.Text({
+						y: stage_dev.height() - 6 * scaling_factor + 2.5*scaling_factor,
+						x:  5*scaling_factor,
+						text: ' < 85%',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectTest_running_dev = new Konva.Rect({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*3,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: textTest_running_dev_color
+					});
+					
+		var textTest_running_dev = new Konva.Text({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*3 + 2.5*scaling_factor,
+						text: ' Test in Progress',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectBuild_running_dev = new Konva.Rect({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*6.25,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: textBuild_running_dev_color
+					});
+					
+		var textBuild_running_dev = new Konva.Text({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*6.25 + 2.5*scaling_factor,
+						text: ' Installation in Progress',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectBuild_failed_dev = new Konva.Rect({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*10.5,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: textBuild_failed_dev_color
+					});
+					
+		var textBuild_failed_dev = new Konva.Text({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*10.5 + 2.5*scaling_factor,
+						text: ' Installation Failed',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectBuild_incomplete_dev = new Konva.Rect({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*14,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: textBuild_incomplete_dev_color
+					});
+					
+		var textBuild_incomplete_dev = new Konva.Text({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*14 + 2.5*scaling_factor,
+						text: ' Setup Missing',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+
+		var rectNotRun_dev = new Konva.Rect({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*17,
+						width: 2.5*scaling_factor,
+						height: 2.5*scaling_factor,
+						fill: '#D5D8D6'
+					});
+					
+		var textNotRun_dev = new Konva.Text({
+						y: stage_dev.height() - 4.5 * scaling_factor,
+						x: section_parts_dev*17 + 2.5*scaling_factor,
+						text: ' Not Yet Run',
+						fontSize: 25*scaling_factor/10,
+						fill: 'black'
+					});
+		
+			layer_dev.add(textLegend);
+
+			layer_dev.add(rectPass100_dev);
+			layer_dev.add(textPass100_dev);
+			layer_dev.add(rectPass_dev);
+			layer_dev.add(textPass_dev);
+			layer_dev.add(rectFail_dev);
+			layer_dev.add(textFail_dev);
+			layer_dev.add(rectSkip_dev);
+			layer_dev.add(textSkip_dev);
+			layer_dev.add(rectNotRun_dev);
+			layer_dev.add(textNotRun_dev);
+
+			layer_dev.add(rectTest_running_dev);
+			layer_dev.add(textTest_running_dev);
+			layer_dev.add(rectBuild_running_dev);
+			layer_dev.add(textBuild_running_dev);
+			layer_dev.add(rectBuild_failed_dev);
+			layer_dev.add(textBuild_failed_dev);
+			layer_dev.add(rectBuild_incomplete_dev);
+			layer_dev.add(textBuild_incomplete_dev);
+
+		for(let i = 0; i < num_dev; i++ ) {
+			var counter_dev = 0;
+			console.log("build selector dev: " + build_selector);
+			// This IF is a hack which would ensure we get a GREY pie slice for NOT RUN Suites
+			if(data[env_selector]['result'][build_selector]['project'][i]['suite'].length == 0) {
+				var temp = {}
+				temp['pass'] = 0;
+				temp['fail'] = 0;
+				temp['skip'] = 0;
+				temp['name'] = 'NOT RUN';
+				data[env_selector]['result'][build_selector]['project'][i]['suite'].push(temp);
+			}
+			
+			var buffer_between_arcs_dev = 2 * data[env_selector]['result'][build_selector]['project'][i]['suite'].length;
+			var size_of_each_arc_dev = (outer_radius_limit_dev - inner_radius_limit_dev - buffer_between_arcs_dev) / data[env_selector]['result'][build_selector]['project'][i]['suite'].length;
+			var start_radius_dev = inner_radius_limit_dev;
+			var end_radius_dev = inner_radius_limit_dev + size_of_each_arc_dev;
+
+			for(let z = 0; z < data[env_selector]['result'][build_selector]['project'][i]['suite'].length; z++) {
+				var testz_dev = data[env_selector]['result'][build_selector]['project'][i]['suite'][z];
+				
+				var pass_dev = testz_dev['pass'];
+				var fail_dev = testz_dev['fail'];
+				var skip_dev = testz_dev['skip'];
+				var test_running_dev = testz_dev['status'];
+				var total_dev = pass_dev + fail_dev; // + skip_dev;
+				var passPercent_dev = pass_dev / total_dev * 100;
+
+				var build_status = ""
+
+				var color_dev = null;
+
+				if( passPercent_dev == 100 ) {
+					color_dev = '#01A36C';
+				} else if( passPercent_dev >= 95 ) {
+					color_dev = '#02cc87';
+				} else if( passPercent_dev < 85 ) {
+					color_dev = '#f73653';
+				} else if( passPercent_dev > 84 && passPercent_dev < 95) {
+					color_dev = '#feb019';
+				} else if(test_running_dev == 'testIsRunning'){
+					color_dev = textTest_running_dev_color;
+					build_status = "Test in Progress"
+				} else if(test_running_dev == 'incompleteBuild'){
+					color_dev = textBuild_incomplete_dev_color;
+					build_status = "Setup Missing"
+				} else if(test_running_dev == 'buildIsInProgress'){
+					color_dev = textBuild_running_dev_color;
+					build_status = "Installation in Progress"
+				} else if(test_running_dev == 'ABORTED' || test_running_dev == 'FAILURE'){
+					color_dev = textBuild_failed_dev_color;
+					build_status = "Installation Failed"
+				} else {
+					color_dev = '#D5D8D6';
+					build_status = "Not Yet Run"
+				}
+				
+				console.log("Pies: " + pies_dev + " Numdev: " + num_dev + "  Angle: 6   Rotation: " + (i * pies_dev));
+				var wedgeSlice_dev = new Konva.Arc({
+								x: stage_dev.width() / 2 ,
+								y: stage_dev.height() / 2,
+								innerRadius: start_radius_dev,
+								outerRadius: end_radius_dev,
+								radius: 350 / data[env_selector]['result'][build_selector]['project'][i]['suite'].length * ( data[env_selector]['result'][build_selector]['project'][i]['suite'].length - counter_dev),
+								angle: pies_dev - angleGapBetweenSlices, // to reduce gap btw sectors reduce this
+								fill: color_dev,
+								stroke: 'white',
+								strokeWidth: 1,
+								rotation: i * pies_dev,
+								id: i + 'wedge' + counter_dev
+							});
+
+				counter_dev = counter_dev + 1;
+				
+				start_radius_dev = start_radius_dev + size_of_each_arc_dev + 2;
+				end_radius_dev = start_radius_dev + size_of_each_arc_dev;
+				
+				createTooltip_dev(wedgeSlice_dev, 
+							data[env_selector]['result'][build_selector]['project'][i]['name'], 
+							data[env_selector]['result'][build_selector]['project'][i]['suite'][z]['name'], 
+							data[env_selector]['result'][build_selector]['project'][i]['suite'][z]['pass'], 
+							data[env_selector]['result'][build_selector]['project'][i]['suite'][z]['fail'], 
+							data[env_selector]['result'][build_selector]['project'][i]['suite'][z]['skip'],
+							data[env_selector]['result'][build_selector]['project'][i]['suite'][z]['percentage'],
+							stage_dev,
+							build_status);
+				
+				createOnClick_dev(wedgeSlice_dev);
+
+				// add the shape to the layer
+				layer_dev.add(wedgeSlice_dev);
+			}
+
+			let new_x_text = text_x[i];
+						
+			let align = null;
+			
+			var complexText_hidden = new Konva.Text({x: 0,
+											y: 0,
+											text: data[env_selector]['result'][build_selector]['project'][i]['name'],
+											fontSize: 12*scaling_factor/5,
+											fontFamily: '"Segoe UI", Arial, sans-serif',
+											fill: '#555',
+											display:'none',
+											align: align
+											});
+
+			if(text_x[i] < stage_dev.width()/2) {
+				align = 'right';
+				new_x_text = text_x[i] - complexText_hidden.width() - 100 * scaling_factor/11;
+			}else {
+				align = 'left';
+				new_x_text = text_x[i] + 100 * scaling_factor/11;
+			}
+			
+			var complexText = new Konva.Text({x: new_x_text,
+											id: i+'TextDev',
+											y: text_y[i] - 5,
+											text: convertFunctionalAreaName(data[env_selector]['result'][build_selector]['project'][i]['name']),
+											fontSize: 12*scaling_factor/5,
+											fontFamily: '"Segoe UI", Arial, sans-serif',
+											fill: '#555',
+											align: align
+											});
+		
+			let yIndex=Math.floor(text_y[i] - 5)
+			yIndexOfLabels.add(yIndex)
+			labelHeight=Math.ceil(complexText_hidden.height()-1)
+			for(let k = 0;k<labelHeight;k++){
+				yIndexOfLabels.add(yIndex + k);
+				yIndexOfLabels.add(yIndex - k);
+			}
+			createOnClick_dev(complexText);
+			listOfKonvaComponents.push(complexText);
+			// layer_dev.add(complexText);
+		}
+	
+		/* Labels for the sectors
+		*/ 	
+		/*var temp_outer_radius_limit_dev = outer_radius_limit_dev + 4 * scaling_factor
+		var len= sector_data[data[env_selector]["env"]].splits.length
+		var prevAngle=0;
+		for(let ab = 0; ab < sector_data[data[env_selector]["env"]].splits.length; ab++) {
+
+			// let test_angle_dev = 360-((ab*pies_dev+(ab+1)*pies_dev)/2)+(pies_dev/5);
+			let test_angle_dev = 360-((sector_data[data[env_selector]["env"]].splits[ab].length*pies_dev)/2) + (pies_dev/5) + prevAngle;
+			prevAngle = 360-(sector_data[data[env_selector]["env"]].splits[ab].length*pies_dev) + prevAngle;
+			let new_x_1 = stage_dev.width()/2+ temp_outer_radius_limit_dev * Math.cos(test_angle_dev * Math.PI/180);
+			let new_y_1 = stage_dev.height()/2 - temp_outer_radius_limit_dev * Math.sin(test_angle_dev * Math.PI/180);
+				
+			let new_x_2 = stage_dev.width()/2  + (temp_outer_radius_limit_dev + 30 * scaling_factor/10)* Math.cos(test_angle_dev * Math.PI/180);
+			let new_y_2 = stage_dev.height()/2 - (temp_outer_radius_limit_dev + 30 * scaling_factor/10) * Math.sin(test_angle_dev * Math.PI/180);
+			
+			let new_x_bend = new_x_2;
+			let new_x_text = new_x_2;
+			
+			if(new_x_2 < stage_dev.width()/2 ) {
+				new_x_bend = new_x_2 - 70;
+				new_x_text = new_x_2;
+			}
+			else {
+				new_x_bend = new_x_2 + 110;
+				new_x_text = new_x_2;
+			}
+			
+			text_x[ab] = new_x_text;
+			text_y[ab] = new_y_2;
+			
+			console.log("Line: (" + new_x_1 + "," + new_y_1 + ") (" + new_x_2 + "," + new_y_2 + ") (" + new_x_bend + "," + new_y_2 + ")");
+			
+			new_y_2=Math.floor(new_y_2)
+			while(yIndexOfLabels.has(new_y_2) && new_y_2 < stage_dev.height()/2){
+					new_y_2--;
+			}
+			while(yIndexOfLabels.has(new_y_2) && new_y_2 >= stage_dev.height()/2){
+					new_y_2++;
+			}	
+
+			if(sector_data[data[env_selector]["env"]].splits[ab].length!=1){
+				var labelLine = new Konva.Line({points: [new_x_1, new_y_1, new_x_2, new_y_2, new_x_bend, new_y_2],
+											stroke: sector_data[data[env_selector]["env"]].color[ab],
+											strokeWidth: 3 *scaling_factor/5,
+											lineCap: 'round',
+											lineJoin: 'round'
+									});
+				
+				layer_dev.add(labelLine);
+			}
+
+			let align = null;
+			
+			var complexText_hidden = new Konva.Text({x: 0,
+											y: 0,
+											text: sector_data[data[env_selector]["env"]].sectors[ab],
+											fontSize: 12*scaling_factor/5,
+											fontFamily: '"Segoe UI", Arial, sans-serif',
+											fill: '#555',
+											display:'none',
+											align: align
+											});
+
+			if(new_x_2 < stage_dev.width()/2) {
+				align = 'right';
+				new_x_text = new_x_2 - complexText_hidden.width() - 170 * scaling_factor/11;
+			}else {
+				align = 'left';
+				new_x_text = new_x_2 + 250 * scaling_factor/11;
+			}
+			
+			var complexText = new Konva.Text({x: new_x_text,
+											id: ab+'Text-sectors',
+											y: new_y_2 - complexText_hidden.height()/2,
+											text: sector_data[data[env_selector]["env"]].sectors[ab],
+											fontSize: 12*scaling_factor/5,
+											fontFamily: '"Segoe UI", Arial, sans-serif',
+											fill:  sector_data[data[env_selector]["env"]].colorText[ab],
+											opacity: 1,
+											align: align
+											});
+
+			createOnClick_dev(complexText);
+			layer_dev.add(complexText);
+		}
+		*/
+		listOfKonvaComponents.forEach(element => {
+			layer_dev.add(element)
+		});
+		// add the layer to the stage
+		stage_dev.add(layer_dev);
+
+		//This height_dev is used to ensure the left half and right half are same height
+		let adjust_height_dev = $("#Dev-LeftSide").height();
+		let dev_height_graph = (adjust_height_dev - 100) * 0.5;
+
+		let dev_height_line_graph = (adjust_height_dev - 100) * 0.5;
+
+		//Create Bar and Line Graph
+		drawDevBarGraph([],
+						[],
+						[],
+						[],
+						dev_height_graph,
+						data[env_selector]['result'][build_selector]['project'][rotation_selector]['suite'][0]['url']);
+
+						let envObj = data[env_selector];
+						if (!envObj) {
+    						console.error("Invalid env_selector:", env_selector);
+    						return;
+						}
+
+					let env = envObj['env'];
+					let results = envObj['result'] || [];
+					let build = results[build_selector];
+					if (!build) {
+    					console.error("Invalid build_selector:", build_selector);
+    					return;
+					}
+
+					let projects = build['project'] || [];
+					let project = projects[rotation_selector];
+					if (!project) {
+    					console.error("Invalid rotation_selector:", rotation_selector);
+    					return;
+					}
+
+					let projectName = project['name'];
+					if (!projectName) {
+    					console.error("Project name missing:", rotation_selector);
+    					return;
+					}
+
+					if (!(timeseries && timeseries[env] && timeseries[env][projectName])) {
+    					console.error("Missing timeseries data for env/project:", env, projectName);
+    					return;
+					}
+
+					const buildData = timeseries[env][projectName][build['build']] || [];
+					drawDevLineGraph(buildData, dev_height_line_graph);
+					
+
+
+		updateLeftSideHeadingDev();
+		updateRightSideHeadingDev(data[env_selector]['result'][build_selector]['project'][rotation_selector]['name']);
+
+		window.onresize = function(){ location.reload(); }
+
+		//Temporarily disable highlight and highlight only the central pie
+		//rotationCounter_dev = 0;
+		rotation_selector = 0;
+		SetHighlight(rotation_selector,
+					stage_dev,
+					data[env_selector]['result'][build_selector]['project'][rotation_selector]);
+		
+		
+		//For the periodic highlighting of slice project wise.
+		//*******STOPPING THE ROTATION FOR NOW ********//
+		/*
+		timerEventDev = setInterval(function() {
+
+			ResetHighlight(rotationCounter_dev,stage_dev);
+
+			//Update rotation counter to next wedge
+			
+			rotationCounter_dev = rotationCounter_dev + 1;
+
+			//Roll over to zero 
+			if( rotationCounter_dev == input_JSON_Dev[build_selector_dev]['project'].length)
+				rotationCounter_dev = 0;
+
+			SetHighlight(rotationCounter_dev,stage_dev);
+			}, animationTimeOut);
+		*/
+
+		//Update Build dropdown options
+		UpdateBuildDropDownOptions();
+		//Update Heading of dropdown
+		window.updateEnvDropDownHeadingDev(env_selector);
+		window.updateBuildDropDownHeadingDev(build_selector);
+	}
+
+	//Function to create OnClick
+	function createOnClick_dev(node) {
+		node.on('click', function() {
+			var clickID = this.getId();
+			var numbers = clickID.match(/\d+/g).map(Number);
+			console.log("Clicked: " + clickID + "     Parsed:" + numbers);
+			HighLightSelection(node,numbers[0]);
+		});
+	}
+
+	//Function to create selection
+	function HighLightSelection(node,indexHighlight) {
+		var temp_stage = node.getStage();
+		var temp_layer = node.getLayer();
+		var prev_rotation_selector = rotation_selector;
+		rotation_selector = indexHighlight;
+		SetHighlight(rotation_selector,
+					node.getStage(),
+					data[env_selector]['result'][build_selector]['project'][rotation_selector]);
+		
+		ResetHighlight(prev_rotation_selector, node);
+	}
+</script>
+
+</html>

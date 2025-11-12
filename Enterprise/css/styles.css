@@ -1,0 +1,272 @@
+header {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 2px;
+  max-height: calc((var(--screen-scale)/9) * 70px);
+}
+h1{
+  font-size: calc((var(--screen-scale)/9) * 36px);
+}
+.w3-col{
+  /* border: black solid 1px; */
+  width: fit-content;
+}
+.w3-bar{
+  background-color: #c2c2c2;
+}
+
+.w3-padding-10 {
+  padding: 10px !important;
+}
+
+.navigation-buttons{
+  font-size: calc((var(--screen-scale)/9) * 16px);
+  /* border: 1px solid black; */
+  border-radius: 10px;
+  background-color: lightgray;
+} 
+
+.nav-bar{
+  border-bottom: 1px rgba(128, 128, 128, 0.5) solid;
+  border-radius: calc((var(--screen-scale)/9) * 10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-height: calc((var(--screen-scale)/9) * 60px); 
+}
+
+.nav-bar > .w3-col > .w3-col{
+  font-size: calc((var(--screen-scale)/9) * 24px);
+}
+
+.icon{
+  height: 24px;
+  max-height: calc((var(--screen-scale)/9) * 24px);
+}
+
+.fa-home{
+  font-size: calc((var(--screen-scale)/9) * 20px);
+}
+
+.headings{
+  font-size: calc((var(--screen-scale)/9) * 24px);
+  max-height: calc((var(--screen-scale)/9) * 50px) ;
+}
+
+.d-flex {
+  display: flex;
+  align-items: center;
+  /* max-width:20%; */
+}
+.left-item {
+  margin-right: auto;
+}
+
+.right-item {
+  margin-right: 10px;
+  margin-left: auto;
+}
+#Dev-LeftSide{
+  width: 60%;
+}
+#Dev-RightSide{
+  width: 40%;
+}
+.footer-bar{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  height: calc((var(--screen-scale)/9) * 40px);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#time_updated{
+  font-size: calc((var(--screen-scale)/9) * 18px);
+}
+/* #buildDataID{
+  border: black solid 1px;
+} */
+
+#dropdown-list{
+  min-width: 0px;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 50%;
+}
+
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media screen and (max-width:600px) {
+  .column {
+    width: 100%;
+  }
+}
+  hr {
+    border: 0;
+    border-top: 0px solid #eee;
+    margin: 0.5%;
+}
+
+/* * {
+    font-family: Arial;
+} */
+
+body {
+    height: 100vh;
+    background: #f9f9f9;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#chart, .chart-box {
+    padding-top: 20px;
+    padding-left: 10px;
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 22px 35px -16px rgba(0,0,0, 0.1);
+}
+
+select.flat-select {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+    background: #008FFB url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'60px\' height=\'60px\'><polyline fill=\'white\' points=\'46.139,15.518 25.166,36.49 4.193,15.519\'/></svg>") no-repeat scroll right 2px top 9px / 16px 16px;
+    border: 0 none;
+    border-radius: 3px;
+    color: #fff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    outline: 0 none;
+    height: 33px;
+    padding: 5px 20px 5px 10px;
+    text-align: center;
+    text-indent: 0.01px;
+    text-overflow: "";
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease 0s;
+    width: auto;
+    -webkit-transition: 0.3s ease all;
+    -moz-transition: 0.3s ease all;
+    -ms-transition: 0.3s ease all;
+    -o-transition: 0.3s ease all;
+    transition: 0.3s ease all;
+  }
+  select.flat-select:focus, select.flat-select:hover {
+    border: 0;
+    outline: 0;
+  }
+  
+
+.apexcharts-canvas {
+    margin: 0 auto;
+}
+
+#html {
+    display: none;
+}
+
+.test-right-top {
+  min-height: 222px;
+  position: relative;
+  max-height: 222px;
+  margin-bottom: 16px;
+}
+
+.test-right-bottom {
+  min-height: 222px;
+  position: relative;
+  max-height: 222px;
+  margin-top: 16px;
+}
+
+/* Modal background */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); 
+  backdrop-filter: blur(5px); 
+}
+
+/* Modal content */
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 10px;
+  width: 50%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  max-height: 60vh;
+  overflow-y: auto;
+  
+}
+
+.modal-header{
+  padding: 10px;
+}
+
+.modal-heading{
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* Close button */
+.close {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #f4f4f4;
+}
+
+td a {
+  text-decoration: none;
+  color: #0036B1;
+}
+#buildDataID {
+  width: 220px;
+}
+
+#build_selector {
+  width: 100% !important;
+  text-align: left !important;
+}
+
+
+#dropdown-list {
+  width: 220px;
+  box-sizing: border-box;
+}
